@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+/* Add Yekan font and apply it globally */
+@font-face {
+  font-family: "Yekan";
+  src: url("./font/Yekan.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Yekan", system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol";
+  }
+}
