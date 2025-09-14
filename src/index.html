@@ -1,59 +1,358 @@
-<!doctype html>
+<!DOCTYPE html>
 <html dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./output.css" rel="stylesheet">
-  <title>وب سایت اسنپ</title>
-</head>
-<body>
-  <div class="w-full border border-b-gray-300 border-b-1 rounded-b-md">
-      <div class=" flex justify-start items-center sm:w-full sm:h-[70px] md:w-4/5 h-[70px] md:h[90px] m-auto">
-         <div class="flex justify-between md:hidden w-full flex-nowrap mx-5">
-            <svg id="hamber-menu" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 cursor-pointer dark:bg-amber-50 dark:rounded-md">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>وب سایت اسنپ</title>
+  </head>
+  <body>
+    <div class="w-full">
+      <div
+        class="flex justify-start items-center sm:w-full sm:h-[70px] md:w-4/5 h-[70px] md:h[90px] m-auto"
+      >
+        <div class="flex justify-between md:hidden w-full flex-nowrap mx-5">
+          <svg
+            id="hamber_menu"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6 cursor-pointer dark:bg-amber-50 dark:rounded-md"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+            />
+          </svg>
+          <img src="/src/img/snappTextLogo.svg" alt="" />
+        </div>
+        <img
+          src="/src/img/snappTextLogo.svg"
+          class="md:flex hidden"
+          alt="logo"
+        />
+
+        <ul
+          class="list-none justify-start items-center mx-7 h-[55px] md:flex hidden"
+        >
+          <li
+            class="flex items-center group/item relative cursor-default hover:text-green-300"
+          >
+            سوپراپ اسنپ
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-[16px] h-[16px] mx-2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m19.5 8.25-7.5 7.5-7.5-7.5"
+              />
             </svg>
-          <img src="/src/img/snappTextLogo.svg" alt="">
-         </div>
-        <img src="/src/img/snappTextLogo.svg" class="md:flex hidden" alt="logo">
-
-         <ul class="list-none  justify-start items-center mx-7 h-[55px] md:flex hidden">
-          <li class="flex items-center group/item  relative cursor-default hover:text-green-300">سوپراپ اسنپ
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-[16px] h-[16px] mx-2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-             </svg>
-             <ul class="group-hover/item:flex hidden w-[170px] absolute top-6 list-none bg-white rounded-lg border border-gray-300 flex-col justify-start items-start text-gray-500 leading-9">
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">درخواست تاکسی</li>
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">پیک موتوری</li>
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">سفارش انلاین غذا</li>
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">سوپرمارکت</li>
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">رزرو بلیط هواپیما</li>
-             </ul>
-
-
-
+            <ul
+              class="group-hover/item:flex hidden w-[170px] absolute top-6 list-none bg-white rounded-lg border border-gray-300 flex-col justify-start items-start text-gray-500 leading-9"
+            >
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                درخواست تاکسی
+              </li>
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                پیک موتوری
+              </li>
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                سفارش انلاین غذا
+              </li>
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                سوپرمارکت
+              </li>
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                رزرو بلیط هواپیما
+              </li>
+            </ul>
           </li>
-          <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">ثبت نام راننده اسنپ</li>
-          <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">باشگاه رانندگان</li>
-          <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">پنل سازمانی</li>
-          <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">بلاگ</li>
-          <li class="flex items-center cursor-pointer group/item px-4 py-1 hover:text-green-400">درباره اسنپ
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-[16px] h-[16px] mx-2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-             </svg>
+          <li
+            class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+          >
+            ثبت نام راننده اسنپ
+          </li>
+          <li
+            class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+          >
+            باشگاه رانندگان
+          </li>
+          <li
+            class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+          >
+            پنل سازمانی
+          </li>
+          <li
+            class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+          >
+            بلاگ
+          </li>
+          <li
+            class="flex items-center cursor-pointer group/item px-4 py-1 hover:text-green-400"
+          >
+            درباره اسنپ
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-[16px] h-[16px] mx-2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m19.5 8.25-7.5 7.5-7.5-7.5"
+              />
+            </svg>
 
-              <ul class="group-hover/item:flex hidden w-[170px] absolute top-12 list-none bg-white rounded-lg border border-gray-300 flex-col justify-start items-start text-gray-500 leading-9">
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">فرصت های شغلی</li>
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">درباره ما</li>
-                <li class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400">تماس با ما</li>
-
-             </ul>
+            <ul
+              class="group-hover/item:flex hidden w-[170px] absolute top-12 list-none bg-white rounded-lg border border-gray-300 flex-col justify-start items-start text-gray-500 leading-9"
+            >
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                فرصت های شغلی
+              </li>
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                درباره ما
+              </li>
+              <li
+                class="flex items-center cursor-pointer px-4 py-1 hover:text-green-400"
+              >
+                تماس با ما
+              </li>
+            </ul>
           </li>
         </ul>
-
-
-
       </div>
-  </div>
-</body>
+    </div>
+
+    <div
+      id="nav_res"
+      class="fixed inset-0 hidden md:hidden bg-black/40 backdrop-blur-[2px] z-40"
+    >
+      <div
+        class="w-full sm:w-1/2 bg-white h-[100vh] shadow-lg -translate-x-full transition-all duration-500 ease-in-out pr-[5px]"
+      >
+        <ul class="list-none flex flex-col justify-start items-end w-full">
+          <li
+            class="flex group/item flex-col text-lg hover:text-emerald-400 items-center cursor-default font-bold w-full py-3 pr-4"
+          >
+            <div class="flex flex-row gap-2 w-full items-center">
+              <div class="flex items-center justify-end">سوپر اسنپ</div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="14"
+                fill="currentColor"
+                class="bi bi-chevron-down"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+                />
+              </svg>
+            </div>
+            <ul
+              class="group-hover/item:flex hidden w-full list-none bg-white rounded-lg flex-col justify-start items-end text-right text-gray-500 leading-9"
+            >
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                درخواست تاکسی
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                پیک موتوری
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                سفارش انلاین غذا
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                سوپرمارکت
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                رزرو بلیط هواپیما
+              </li>
+            </ul>
+          </li>
+
+          <li
+            class="flex w-full items-center justify-start py-3 pr-4 cursor-pointer text-lg hover:text-emerald-400"
+          >
+            ثبت نام راننده اسنپ
+            <p class="text-emerald-600 text-[15px] mx-2">(سواری موتوری وانت)</p>
+          </li>
+
+          <li
+            class="flex w-full items-center py-3 pr-4 cursor-pointer text-lg hover:text-emerald-400"
+          >
+            باشگاه رانندگان
+          </li>
+          <li
+            class="flex w-full items-center py-3 pr-4 cursor-pointer text-lg hover:text-emerald-400"
+          >
+            پنل سازمانی
+          </li>
+          <li
+            class="flex w-full items-center py-3 pr-4 cursor-pointer text-lg hover:text-emerald-400"
+          >
+            بلاگ
+          </li>
+
+          <li
+            class="flex group/item flex-col items-center cursor-pointer font-bold w-full py-3 pr-4 hover:text-emerald-400"
+          >
+            <div class="flex gap-2 w-full text-lg items-center justify-start">
+              <div class="flex items-center">درباره اسنپ</div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="14"
+                fill="currentColor"
+                class="bi bi-chevron-down"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+                />
+              </svg>
+            </div>
+            <ul
+              class="group-hover/item:flex hidden w-full list-none bg-white rounded-lg flex-col justify-start items-end text-right text-gray-500 leading-9"
+            >
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                درخواست تاکسی
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                پیک موتوری
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                سفارش انلاین غذا
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                سوپرمارکت
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                رزرو بلیط هواپیما
+              </li>
+            </ul>
+          </li>
+          <hr class="flex border-gray-500 w-full items-center" />
+          <!-- اپلیکیشن -->
+          <li
+            class="flex group/item flex-col items-center cursor-pointer font-bold w-full py-3 pr-4 text-emerald-400 transition-all duration-300 ease-in-out"
+          >
+            <div class="flex gap-2 w-full text-lg items-center justify-start">
+              <div class="flex items-center">اپلیکیشن اسنپ</div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="14"
+                fill="currentColor"
+                class="bi bi-chevron-down"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+                />
+              </svg>
+            </div>
+            <ul
+              class="group-hover/item:flex hidden w-full list-none bg-white rounded-lg flex-col justify-start items-end text-right text-gray-500 leading-9"
+            >
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                درخواست تاکسی
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                پیک موتوری
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                سفارش انلاین غذا
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                سوپرمارکت
+              </li>
+              <li
+                class="w-full text-right cursor-pointer py-2 text-base hover:text-green-400"
+              >
+                رزرو بلیط هواپیما
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- js for hamber menu -->
+    <script>
+      let nav_res = document.querySelector("#nav_res");
+      let nav_menu = nav_res.querySelector("div");
+      let hamber_menu = document.querySelector("#hamber_menu");
+
+      hamber_menu.addEventListener("click", () => {
+        if (nav_res.classList.contains("hidden")) {
+          nav_res.classList.remove("hidden");
+          setTimeout(() => {
+            nav_menu.classList.remove("-translate-x-full");
+          }, 10);
+        } else {
+          nav_menu.classList.add("-translate-x-full");
+          setTimeout(() => {
+            nav_res.classList.add("hidden");
+          }, 500);
+        }
+      });
+    </script>
+  </body>
 </html>

@@ -3,7 +3,7 @@
 /* Add Yekan font and apply it globally */
 @font-face {
   font-family: "Yekan";
-  src: url("./font/Yekan.ttf") format("truetype");
+  src: url("./font/IRANSans-Edit.ttf") format("truetype");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
